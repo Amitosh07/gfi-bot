@@ -41,8 +41,8 @@
   "scikit-learn/scikit-learn": [],
   "tensorchord/pgvecto.rs": [],
   "vllm-project/vllm": [
-    25700,
-    72686
+    72686,
+    25700
   ],
   "zulip/zulip": []
 }
