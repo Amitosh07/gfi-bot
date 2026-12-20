@@ -3,10 +3,10 @@
   "Textualize/rich": [],
   "Textualize/textual": [],
   "astral-sh/ruff": [
+    30345,
     27495,
     14985,
-    970,
-    30345
+    970
   ],
   "astral-sh/uv": [
     18626
